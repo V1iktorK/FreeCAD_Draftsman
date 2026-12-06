@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="http://www.freecad.org/wiki/index.php?title=Svg_Namespace" version="1.1" width="420mm" height="297mm" viewBox="0 0 420 297">
+<!-- TEST v2: правильный формат полей (значение в tspan) + шрифт ГОСТ 2.304 -->
+  <g id="frame" style="stroke:black; stroke-width:1; fill:none">
+    <rect x="5" y="5" width="410" height="287"/>
+    <rect x="20" y="5" width="395" height="287"/>
+  </g>
+  <g id="title_block_data_fields" style="font-size:5px;font-family:'GOST 2.304';text-anchor:start;fill:#000000;stroke:none">
+    <text id="naimenovanie_data_field" x="231" y="248.2" freecad:editable="Naimenovanie" freecad:autofill="title"><tspan>Naimenovanie izdeliya</tspan></text>
+    <text id="oboznachenie_data_field" x="231" y="256.2" freecad:editable="Oboznachenie"><tspan>KURSOVAYA.TEST</tspan></text>
+    <text id="massa_data_field" x="231" y="264.2" freecad:editable="Massa"><tspan>0,0 kg</tspan></text>
+    <text id="material_data_field" x="231" y="272.2" freecad:editable="Material"><tspan>Stal 45</tspan></text>
+    <text id="list_data_field" x="395" y="284.2" freecad:editable="Sheet" freecad:autofill="sheet"><tspan>1 / 1</tspan></text>
+    <text id="data_data_field" x="331" y="284.2" freecad:editable="Data" freecad:autofill="date"><tspan>YYYY-MM-DD</tspan></text>
+    <text id="org_data_field" x="390" y="248.1" freecad:editable="Organization" freecad:autofill="organization"><tspan>ETI MGTU STANKIN</tspan></text>
+    <text id="razrab_data_field" x="255" y="278.2" freecad:editable="Razrabotal"><tspan>Kazistov V.V.</tspan></text>
+    <text id="proveril_data_field" x="315" y="278.2" freecad:editable="Proveril"><tspan>Kniazev V.V.</tspan></text>
+    <text id="masshtab_data_field" x="360" y="278.2" freecad:editable="Masshtab"><tspan>1:2</tspan></text>
+  </g>
+</svg>
