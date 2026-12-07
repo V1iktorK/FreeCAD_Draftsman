@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:freecad="http://www.freecad.org/wiki/index.php?title=Svg_Namespace"
+  version="1.1" width="841mm" height="594mm" viewBox="0 0 841 594">
+  <g id="frame" style="stroke:black; stroke-width:0.7; fill:none">
+    <rect x="20" y="5" width="816.0" height="584.0"/>
+  </g>
+  <g id="stamp" style="stroke:black; stroke-width:0.35; fill:none">
+    <rect x="651.0" y="534.0" width="185" height="55" style="stroke-width:0.7"/>
+    <line x1="651.0" y1="549.0" x2="836.0" y2="549.0"/>
+    <line x1="651.0" y1="574.0" x2="836.0" y2="574.0"/>
+    <line x1="651.0" y1="539.0" x2="716.0" y2="539.0"/>
+    <line x1="651.0" y1="544.0" x2="716.0" y2="544.0"/>
+    <line x1="651.0" y1="549.0" x2="716.0" y2="549.0"/>
+    <line x1="651.0" y1="554.0" x2="716.0" y2="554.0"/>
+    <line x1="651.0" y1="559.0" x2="716.0" y2="559.0"/>
+    <line x1="651.0" y1="564.0" x2="716.0" y2="564.0"/>
+    <line x1="651.0" y1="569.0" x2="716.0" y2="569.0"/>
+    <line x1="651.0" y1="574.0" x2="716.0" y2="574.0"/>
+    <line x1="651.0" y1="579.0" x2="716.0" y2="579.0"/>
+    <line x1="651.0" y1="584.0" x2="716.0" y2="584.0"/>
+    <line x1="786.0" y1="554.0" x2="836.0" y2="554.0"/>
+    <line x1="786.0" y1="559.0" x2="836.0" y2="559.0"/>
+    <line x1="786.0" y1="569.0" x2="836.0" y2="569.0"/>
+    <line x1="658.0" y1="534.0" x2="658.0" y2="589.0"/>
+    <line x1="691.0" y1="534.0" x2="691.0" y2="589.0"/>
+    <line x1="706.0" y1="534.0" x2="706.0" y2="589.0"/>
+    <line x1="668.0" y1="534.0" x2="668.0" y2="559.0"/>
+    <line x1="786.0" y1="549.0" x2="786.0" y2="589.0"/>
+    <line x1="791.0" y1="554.0" x2="791.0" y2="569.0"/>
+    <line x1="796.0" y1="554.0" x2="796.0" y2="569.0"/>
+    <line x1="801.0" y1="549.0" x2="801.0" y2="569.0"/>
+    <line x1="817.7" y1="549.0" x2="817.7" y2="569.0"/>
+    <line x1="806.0" y1="569.0" x2="806.0" y2="574.0"/>
+  </g>
+  <g id="stamp_texts">
+  <text x="654.5" y="537.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Изм.</tspan></text>
+  <text x="663.0" y="537.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Лист</tspan></text>
+  <text x="679.5" y="537.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>№ докум.</tspan></text>
+  <text x="698.5" y="537.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Подп.</tspan></text>
+  <text x="711.0" y="537.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Дата</tspan></text>
+  <text x="659.5" y="28.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Разраб.</tspan></text>
+  <text x="679.5" y="28.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Razrab" freecad:editable="Razrab"><tspan>Казистов В.В.</tspan></text>
+  <text x="698.5" y="28.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan></tspan></text>
+  <text x="711.0" y="28.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>__.__.____</tspan></text>
+  <text x="659.5" y="33.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Пров.</tspan></text>
+  <text x="679.5" y="33.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Proveril" freecad:editable="Proveril"><tspan>Князев В.В.</tspan></text>
+  <text x="698.5" y="33.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan></tspan></text>
+  <text x="711.0" y="33.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>__.__.____</tspan></text>
+  <text x="659.5" y="38.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Т. контр.</tspan></text>
+  <text x="698.5" y="38.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan></tspan></text>
+  <text x="711.0" y="38.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>__.__.____</tspan></text>
+  <text x="659.5" y="43.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Н. контр.</tspan></text>
+  <text x="698.5" y="43.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan></tspan></text>
+  <text x="711.0" y="43.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>__.__.____</tspan></text>
+  <text x="659.5" y="48.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Утв.</tspan></text>
+  <text x="698.5" y="48.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan></tspan></text>
+  <text x="711.0" y="48.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>__.__.____</tspan></text>
+  <text x="698.5" y="53.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan></tspan></text>
+  <text x="711.0" y="53.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>__.__.____</tspan></text>
+  <text x="746.0" y="540.0" style="font-size:5.0px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;font-weight:bold"><tspan>Наименование изделия (документа)</tspan></text>
+  <text x="746.0" y="546.0" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Naimenovanie" freecad:editable="Naimenovanie"><tspan>(именительный падеж, имя существительное первым)</tspan></text>
+  <text x="751.0" y="553.0" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>(Обозначение документа)</tspan></text>
+  <text x="751.0" y="560.0" style="font-size:5.0px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Oboznachenie" freecad:editable="Oboznachenie"><tspan>КУРСОВАЯ.02</tspan></text>
+  <text x="751.0" y="571.0" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>ГОСТ Р 2.201</tspan></text>
+  <text x="751.0" y="578.0" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Material" freecad:editable="Material"><tspan>(Материал детали)</tspan></text>
+  <text x="751.0" y="585.0" style="font-size:3.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_MaterialValue" freecad:editable="MaterialValue"><tspan>Сталь 45</tspan></text>
+  <text x="793.5" y="552.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Лит.</tspan></text>
+  <text x="809.3" y="552.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Масса</tspan></text>
+  <text x="826.8" y="552.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>Масштаб</tspan></text>
+  <text x="793.5" y="565.0" style="font-size:5.0px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Litera" freecad:editable="Litera"><tspan>О</tspan></text>
+  <text x="809.3" y="565.0" style="font-size:5.0px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Massa" freecad:editable="Massa"><tspan>1,7</tspan></text>
+  <text x="826.8" y="565.0" style="font-size:5.0px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Masshtab" freecad:editable="Masshtab"><tspan>1:2</tspan></text>
+  <text x="796.0" y="572.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Sheet" freecad:editable="Sheet" freecad:autofill="sheet"><tspan>Лист</tspan></text>
+  <text x="821.0" y="572.6" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_SheetAll" freecad:editable="SheetAll"><tspan>Листов</tspan></text>
+  <text x="811.0" y="578.0" style="font-size:2.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal"><tspan>(Организация)</tspan></text>
+  <text x="811.0" y="585.0" style="font-size:3.5px;font-family:'GOST 2.304';text-anchor:middle;stroke:none;fill:black;normal" id="f_Organization" freecad:editable="Organization" freecad:autofill="organization"><tspan>ЕТИ МГТУ «СТАНКИН»</tspan></text>
+  </g>
+</svg>
